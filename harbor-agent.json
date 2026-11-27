@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "flywheel",
+  "version": "0.1.4+38567b7e1255",
+  "protocol": "acp",
+  "runtime": {
+    "kind": "python-uv",
+    "python": "3.12",
+    "project": ".",
+    "lockfile": "uv.lock",
+    "entrypoint": [
+      "flywheel-acp"
+    ]
+  }
+}
