@@ -1,0 +1,39 @@
+{
+  "benchmark_rules": null,
+  "build_id": "b5283a11edf1",
+  "claude_engine": {
+    "cli_version": "2.1.321",
+    "sha256": "426c33815ca6645a772f722fbff10dbf2cbdb124a8aeab733c1365dbf8bbf61f",
+    "wheel": {
+      "sha256": "0e5237ce189ae316ffbdfbb205277ea9387222b9c3cb6668ce533335ce7c759d",
+      "url": "https://files.pythonhosted.org/packages/b9/28/740605fe81c0afc5216074adc1486d43e8985abfa9e318e761eb78f6298c/claude_agent_sdk-0.2.180-py3-none-manylinux_2_17_x86_64.whl"
+    }
+  },
+  "flywheel_config": {
+    "path": "flywheel.toml",
+    "sha256": "4f7a2861ba5064a61a29650d5a69af9113aea9aae111fe91a2f70e7fb617ec77",
+    "source_path": "bench/harbor/configs/ds-opus-medium-shipped.toml"
+  },
+  "flywheel_source": {
+    "commit": "86fe9df260d9d5e24b373bf868cda56f4bf71969",
+    "release_tag": null,
+    "version": "0.1.4"
+  },
+  "runtime_archive": {
+    "path": "runtime/flywheel-linux-x64.tar.xz",
+    "sha256": "81d98d9e16563a259121ed1332bb843ba9a5aac5386e077bdf8ce95c2242fa9a"
+  },
+  "schema_version": 3,
+  "shim_files": {
+    "flywheel_harbor_agent/__init__.py": "e80fa1c562844f613c5cceb3d40c59ce89611de6f5376cd933469ea7c736d721",
+    "flywheel_harbor_agent/shim.py": "f8fc0a064ebc68151b9acc5fb69cfd134ec16089e3861445d6b2eea40735e4d8",
+    "flywheel_harbor_agent/trial_runtime.py": "8cdcf372a7b60492f66c8276ee0285e1204b98ec48272beb50c7d84a9e927290",
+    "pyproject.toml": "42debc3c4570c4ee917a7755f6c6c37dc1d7cd75fda3df34db58489d925d3798",
+    "uv.lock": "327b06d6df3d270e09fcc529b06fe927342f22023f1fe8847e322b682bf23d82"
+  },
+  "store_analyzer": {
+    "path": "store-analysis/trial-store-analysis.js",
+    "sha256": "49dbe76e9ee6926d98b6462c9c6d5cabb3fa8e4b76bd4b8de7beb488c730f502",
+    "source_path": "bench/harbor/trial-store-analysis.ts"
+  }
+}
